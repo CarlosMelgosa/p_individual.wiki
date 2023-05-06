@@ -1,4 +1,4 @@
-**# Introducció**
+**# # # # # # Introducció**
 En aquesta pràctica hem implementat el que vam fer amb vue i html però aquest cop amb phaser, el joc del memory passat a phaser i un nou mode de joc en el qual es van superant nivells fins que ja no es pot més.
 
 **# Descripció del disseny del joc**
